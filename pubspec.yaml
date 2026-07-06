@@ -1,0 +1,31 @@
+name: project_uas_noufan
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  image_picker: ^1.0.4
+  intl: ^0.18.1
+  google_fonts: ^6.1.0
+  fl_chart: ^0.68.0
+  pdf: ^3.10.1
+  printing: ^5.9.3
+
+
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/foto1.png
